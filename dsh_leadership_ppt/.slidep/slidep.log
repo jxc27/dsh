@@ -1,0 +1,639 @@
+=== boot pid=58144 ts=2026-08-18 21:09:41.068 cwd=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt argv=C:\Users\zhouw\.workbuddy\binaries\node\versions\22.22.2\node_modules\@tencent\slidep\dist\slidep-start.js --project "E:/ZhuoMian/deepseek harness/dsh_leadership_ppt" --filename dsh_leadership_ppt.pptx ===
+[2026-08-18 21:09:41.066] [INFO ] [pid=58144] [start] invoked pid=58144 cwd=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt daemonChild=no dev=no argv=[--project E:/ZhuoMian/deepseek harness/dsh_leadership_ppt --filename dsh_leadership_ppt.pptx]
+[2026-08-18 21:09:41.069] [INFO ] [pid=58144] [start] spawning daemon projectDir=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt filename=dsh_leadership_ppt.pptx
+[2026-08-18 21:09:41.080] [INFO ] [pid=58144] [start] daemon spawned childPid=44988; waiting started ipc
+=== boot pid=44988 ts=2026-08-18 21:09:42.339 cwd=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt argv=C:\Users\zhouw\.workbuddy\binaries\node\versions\22.22.2\node_modules\@tencent\slidep\dist\slidep-start.js --project "E:/ZhuoMian/deepseek harness/dsh_leadership_ppt" --filename dsh_leadership_ppt.pptx --__daemon-child ===
+[2026-08-18 21:09:42.338] [INFO ] [pid=44988] [start] invoked pid=44988 cwd=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt daemonChild=yes dev=no argv=[--project E:/ZhuoMian/deepseek harness/dsh_leadership_ppt --filename dsh_leadership_ppt.pptx --__daemon-child]
+[2026-08-18 21:09:42.340] [INFO ] [pid=44988] [start] daemon child runWorker ppid=58144
+[2026-08-18 21:09:42.340] [INFO ] [pid=44988] [worker] start projectDir=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt filename=dsh_leadership_ppt.pptx version=5.4.4
+[2026-08-18 21:09:42.341] [INFO ] [pid=44988] [worker] init ok dirs=ready
+[2026-08-18 21:09:42.342] [INFO ] [pid=44988] [server-url] env TENCENT_DOCS_LOCAL_MCP = http://127.0.0.1:39099/mcp
+[2026-08-18 21:09:42.342] [INFO ] [pid=44988] [worker] openFile start
+[2026-08-18 21:09:42.343] [INFO ] [pid=44988] [open-file] copy blank.pptx start src=C:\Users\zhouw\.workbuddy\binaries\node\versions\22.22.2\node_modules\@tencent\slidep\dist\resources\pptx\blank.pptx dest=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:09:42.346] [INFO ] [pid=44988] [open-file] copy blank.pptx ok dest=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=3
+[2026-08-18 21:09:42.370] [ERROR] [pid=44988] [http] editorStatus http 404 url=http://127.0.0.1:39099/api/editor/status body={"code":-1,"message":"no editor open for file_path=E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\dsh_leadership_ppt.pptx"} ms=23
+[2026-08-18 21:09:42.370] [INFO ] [pid=44988] [open-file] open send url=http://127.0.0.1:39099/localapi/open filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:09:42.381] [INFO ] [pid=44988] [open-file] open ok fileId=A9715ACE fileType=slide filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=10
+[2026-08-18 21:09:42.381] [INFO ] [pid=44988] [worker] openFile ok fileId=A9715ACE filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:09:42.382] [INFO ] [pid=44988] [worker] previewUrl=http://127.0.0.1:39099/static/slide/pc.html?local_edit=1&client=sdk_local&localFilePath=E%3A%5CZhuoMian%5Cdeepseek+harness%5Cdsh_leadership_ppt%5Cdsh_leadership_ppt.pptx
+[2026-08-18 21:09:42.383] [INFO ] [pid=44988] [state] state.json not found, creating path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\.slidep\state.json filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:09:42.384] [INFO ] [pid=44988] [worker] commitEndpoint=http://127.0.0.1:39099/localapi/commitrevision
+[2026-08-18 21:09:42.388] [INFO ] [pid=44988] [mcp] mcp:slide_get_info send url=http://127.0.0.1:39099/mcp args={"file_id":"A9715ACE-A8C7-48F7-A844-2DA23085D03A"}
+[2026-08-18 21:09:42.391] [INFO ] [pid=44988] [mcp] mcp:slide_get_info ok ms=3
+[2026-08-18 21:09:42.391] [INFO ] [pid=44988] [purge] purge start backendSlideCount=0
+[2026-08-18 21:09:42.392] [INFO ] [pid=44988] [purge] purge ok removed=0 ms=7
+[2026-08-18 21:09:42.392] [INFO ] [pid=44988] [worker] initial sync submitted pages=0
+[2026-08-18 21:09:42.392] [INFO ] [pid=44988] [sync] submit nextRound=1 dirty=<none> pendingDirtySize=0 merged=no
+[2026-08-18 21:09:42.393] [INFO ] [pid=44988] [sync] drain start round=1 pendingDirtySize=0
+[2026-08-18 21:09:42.393] [INFO ] [pid=44988] [sync] aligned round=1 attempt=1 size=0 desired=0 pendingDirtySize=0
+[2026-08-18 21:09:42.395] [INFO ] [pid=44988] [worker] ready fileId=A9715ACE backendUrl=http://127.0.0.1:39099 initialPages=0 ms=55
+[2026-08-18 21:09:42.396] [INFO ] [pid=44988] [sync] reconcile ok round=1 attempt=1 ms=3
+[2026-08-18 21:09:42.396] [INFO ] [pid=44988] [sync] drain end round=1 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=3
+[2026-08-18 21:09:42.397] [INFO ] [pid=58144] [start] daemon started childPid=44988 ms=1328
+[2026-08-18 21:09:42.399] [INFO ] [pid=44988] [watcher] ready dir=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides
+[2026-08-18 21:10:16.734] [INFO ] [pid=44988] [watcher] event=add file=slides\02_catalog.slide
+[2026-08-18 21:10:16.735] [INFO ] [pid=44988] [watcher] event=add file=slides\01_cover.slide
+[2026-08-18 21:10:17.250] [INFO ] [pid=44988] [watcher] flush batch dirty=[02_catalog,01_cover] size=2
+[2026-08-18 21:10:17.250] [INFO ] [pid=44988] [sync] submit nextRound=2 dirty=02_catalog,01_cover pendingDirtySize=2 merged=no
+[2026-08-18 21:10:17.250] [INFO ] [pid=44988] [sync] drain start round=2 pendingDirtySize=2
+[2026-08-18 21:10:17.251] [INFO ] [pid=44988] [sync] step=add round=2 attempt=1 pageId=01_cover index=0
+[2026-08-18 21:10:17.251] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=01_cover index=0
+[2026-08-18 21:10:17.252] [INFO ] [pid=44988] [render] start pageId=01_cover file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\01_cover.slide
+[2026-08-18 21:10:17.885] [INFO ] [pid=44988] [render] ok pageId=01_cover slides=1 ms=633
+[2026-08-18 21:10:17.886] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:01u4lcfk': {
+      id: 'rel:01u4lcfk',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\c476343169a02ea3b2b8ae0f820390bf.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:10:17.903] [INFO ] [pid=44988] [commit] commit send pageId=fe535b targetIndex=0 version=1 baseVersion=0 revisionBytes=10792
+[2026-08-18 21:10:17.911] [INFO ] [pid=44988] [commit] commit ok pageId=fe535b revisionId=0fcc5bfc ms=7
+[2026-08-18 21:10:17.913] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=01_cover slideId=fe535b index=0 version=1 baseVersion=0 revisionId=0fcc5bfc code=0 images=[local=1 remote=0 cached=0 failed=0] ms=662
+[2026-08-18 21:10:17.913] [INFO ] [pid=44988] [sync] step=add round=2 attempt=1 pageId=02_catalog index=1
+[2026-08-18 21:10:17.914] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=02_catalog index=1
+[2026-08-18 21:10:17.914] [INFO ] [pid=44988] [render] start pageId=02_catalog file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\02_catalog.slide
+[2026-08-18 21:10:18.048] [INFO ] [pid=44988] [render] ok pageId=02_catalog slides=1 ms=134
+[2026-08-18 21:10:18.049] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:10:18.062] [INFO ] [pid=44988] [commit] commit send pageId=5e3659 targetIndex=1 version=2 baseVersion=1 revisionBytes=21404
+[2026-08-18 21:10:18.071] [INFO ] [pid=44988] [commit] commit ok pageId=5e3659 revisionId=02e6fc87 ms=9
+[2026-08-18 21:10:18.073] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=02_catalog slideId=5e3659 index=1 version=2 baseVersion=1 revisionId=02e6fc87 code=0 images=[local=0 remote=0 cached=0 failed=0] ms=159
+[2026-08-18 21:10:18.073] [INFO ] [pid=44988] [sync] aligned round=2 attempt=1 size=2 desired=2 pendingDirtySize=0
+[2026-08-18 21:10:18.074] [INFO ] [pid=44988] [sync] reconcile ok round=2 attempt=1 ms=823
+[2026-08-18 21:10:18.074] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:10:18.074] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:10:18.113] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=37
+[2026-08-18 21:10:18.113] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=39
+[2026-08-18 21:10:18.114] [INFO ] [pid=44988] [sync] drain end round=2 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=864
+[2026-08-18 21:10:42.895] [INFO ] [pid=44988] [watcher] event=add file=slides\03_sec1.slide
+[2026-08-18 21:10:42.895] [INFO ] [pid=44988] [watcher] event=add file=slides\04_three_waves.slide
+[2026-08-18 21:10:42.896] [INFO ] [pid=44988] [watcher] event=add file=slides\06_sec2.slide
+[2026-08-18 21:10:42.896] [INFO ] [pid=44988] [watcher] event=add file=slides\05_window.slide
+[2026-08-18 21:10:43.396] [INFO ] [pid=44988] [watcher] flush batch dirty=[03_sec1,04_three_waves,06_sec2,05_window] size=4
+[2026-08-18 21:10:43.396] [INFO ] [pid=44988] [sync] submit nextRound=3 dirty=03_sec1,04_three_waves,06_sec2,05_window pendingDirtySize=4 merged=no
+[2026-08-18 21:10:43.397] [INFO ] [pid=44988] [sync] drain start round=3 pendingDirtySize=4
+[2026-08-18 21:10:43.397] [INFO ] [pid=44988] [sync] step=add round=3 attempt=1 pageId=03_sec1 index=2
+[2026-08-18 21:10:43.398] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=03_sec1 index=2
+[2026-08-18 21:10:43.398] [INFO ] [pid=44988] [render] start pageId=03_sec1 file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\03_sec1.slide
+[2026-08-18 21:10:43.433] [INFO ] [pid=44988] [render] ok pageId=03_sec1 slides=1 ms=35
+[2026-08-18 21:10:43.434] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:012z4lhj': {
+      id: 'rel:012z4lhj',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\66dce2bae33b941570a51451def643d6.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:10:43.440] [INFO ] [pid=44988] [commit] commit send pageId=6edaf3 targetIndex=2 version=3 baseVersion=2 revisionBytes=6208
+[2026-08-18 21:10:43.445] [INFO ] [pid=44988] [commit] commit ok pageId=6edaf3 revisionId=22c6af7b ms=4
+[2026-08-18 21:10:43.446] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=03_sec1 slideId=6edaf3 index=2 version=3 baseVersion=2 revisionId=22c6af7b code=0 images=[local=1 remote=0 cached=0 failed=0] ms=48
+[2026-08-18 21:10:43.446] [INFO ] [pid=44988] [sync] step=add round=3 attempt=1 pageId=04_three_waves index=3
+[2026-08-18 21:10:43.447] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=04_three_waves index=3
+[2026-08-18 21:10:43.448] [INFO ] [pid=44988] [render] start pageId=04_three_waves file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\04_three_waves.slide
+[2026-08-18 21:10:43.543] [INFO ] [pid=44988] [render] ok pageId=04_three_waves slides=1 ms=95
+[2026-08-18 21:10:43.543] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:003pdi15': {
+      id: 'rel:003pdi15',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\e97df198ef8f946a2d4a5bc885b35a95.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:10:43.548] [INFO ] [pid=44988] [commit] commit send pageId=4b16b7 targetIndex=3 version=4 baseVersion=3 revisionBytes=17272
+[2026-08-18 21:10:43.556] [INFO ] [pid=44988] [commit] commit ok pageId=4b16b7 revisionId=9782a81e ms=7
+[2026-08-18 21:10:43.557] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=04_three_waves slideId=4b16b7 index=3 version=4 baseVersion=3 revisionId=9782a81e code=0 images=[local=1 remote=0 cached=0 failed=0] ms=110
+[2026-08-18 21:10:43.558] [INFO ] [pid=44988] [sync] step=add round=3 attempt=1 pageId=05_window index=4
+[2026-08-18 21:10:43.558] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=05_window index=4
+[2026-08-18 21:10:43.558] [INFO ] [pid=44988] [render] start pageId=05_window file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\05_window.slide
+[2026-08-18 21:10:43.632] [INFO ] [pid=44988] [render] ok pageId=05_window slides=1 ms=74
+[2026-08-18 21:10:43.633] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:10:43.636] [INFO ] [pid=44988] [commit] commit send pageId=310083 targetIndex=4 version=5 baseVersion=4 revisionBytes=19252
+[2026-08-18 21:10:43.643] [INFO ] [pid=44988] [commit] commit ok pageId=310083 revisionId=f8fb3083 ms=7
+[2026-08-18 21:10:43.644] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=05_window slideId=310083 index=4 version=5 baseVersion=4 revisionId=f8fb3083 code=0 images=[local=0 remote=0 cached=0 failed=0] ms=86
+[2026-08-18 21:10:43.645] [INFO ] [pid=44988] [sync] step=add round=3 attempt=1 pageId=06_sec2 index=5
+[2026-08-18 21:10:43.645] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=06_sec2 index=5
+[2026-08-18 21:10:43.646] [INFO ] [pid=44988] [render] start pageId=06_sec2 file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\06_sec2.slide
+[2026-08-18 21:10:43.666] [INFO ] [pid=44988] [render] ok pageId=06_sec2 slides=1 ms=21
+[2026-08-18 21:10:43.666] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:012z4lhj': {
+      id: 'rel:012z4lhj',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\66dce2bae33b941570a51451def643d6.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:10:43.671] [INFO ] [pid=44988] [commit] commit send pageId=0d9c66 targetIndex=5 version=6 baseVersion=5 revisionBytes=5864
+[2026-08-18 21:10:43.681] [INFO ] [pid=44988] [commit] commit ok pageId=0d9c66 revisionId=62402c7a ms=10
+[2026-08-18 21:10:43.683] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=06_sec2 slideId=0d9c66 index=5 version=6 baseVersion=5 revisionId=62402c7a code=0 images=[local=1 remote=0 cached=0 failed=0] ms=38
+[2026-08-18 21:10:43.683] [INFO ] [pid=44988] [sync] aligned round=3 attempt=1 size=6 desired=6 pendingDirtySize=0
+[2026-08-18 21:10:43.684] [INFO ] [pid=44988] [sync] reconcile ok round=3 attempt=1 ms=287
+[2026-08-18 21:10:43.684] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:10:43.684] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:10:43.717] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=32
+[2026-08-18 21:10:43.717] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=33
+[2026-08-18 21:10:43.718] [INFO ] [pid=44988] [sync] drain end round=3 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=321
+[2026-08-18 21:11:16.274] [INFO ] [pid=44988] [watcher] event=add file=slides\07_profile.slide
+[2026-08-18 21:11:16.275] [INFO ] [pid=44988] [watcher] event=add file=slides\08_architecture.slide
+[2026-08-18 21:11:16.276] [INFO ] [pid=44988] [watcher] event=add file=slides\10_capability_map.slide
+[2026-08-18 21:11:16.276] [INFO ] [pid=44988] [watcher] event=add file=slides\09_sec3.slide
+[2026-08-18 21:11:16.790] [INFO ] [pid=44988] [watcher] flush batch dirty=[07_profile,08_architecture,10_capability_map,09_sec3] size=4
+[2026-08-18 21:11:16.790] [INFO ] [pid=44988] [sync] submit nextRound=4 dirty=07_profile,08_architecture,10_capability_map,09_sec3 pendingDirtySize=4 merged=no
+[2026-08-18 21:11:16.791] [INFO ] [pid=44988] [sync] drain start round=4 pendingDirtySize=4
+[2026-08-18 21:11:16.792] [INFO ] [pid=44988] [sync] step=add round=4 attempt=1 pageId=07_profile index=6
+[2026-08-18 21:11:16.792] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=07_profile index=6
+[2026-08-18 21:11:16.792] [INFO ] [pid=44988] [render] start pageId=07_profile file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\07_profile.slide
+[2026-08-18 21:11:16.923] [INFO ] [pid=44988] [render] ok pageId=07_profile slides=1 ms=131
+[2026-08-18 21:11:16.923] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:11:16.937] [INFO ] [pid=44988] [commit] commit send pageId=c28ddb targetIndex=6 version=7 baseVersion=6 revisionBytes=26568
+[2026-08-18 21:11:16.944] [INFO ] [pid=44988] [commit] commit ok pageId=c28ddb revisionId=4d1632d4 ms=6
+[2026-08-18 21:11:16.946] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=07_profile slideId=c28ddb index=6 version=7 baseVersion=6 revisionId=4d1632d4 code=0 images=[local=0 remote=0 cached=0 failed=0] ms=154
+[2026-08-18 21:11:16.947] [INFO ] [pid=44988] [sync] step=add round=4 attempt=1 pageId=08_architecture index=7
+[2026-08-18 21:11:16.947] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=08_architecture index=7
+[2026-08-18 21:11:16.948] [INFO ] [pid=44988] [render] start pageId=08_architecture file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\08_architecture.slide
+[2026-08-18 21:11:17.011] [INFO ] [pid=44988] [render] ok pageId=08_architecture slides=1 ms=63
+[2026-08-18 21:11:17.012] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:006ijjpc': {
+      id: 'rel:006ijjpc',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\18830f80292f608780287af4146c0752.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:11:17.018] [INFO ] [pid=44988] [commit] commit send pageId=64bc8f targetIndex=7 version=8 baseVersion=7 revisionBytes=20308
+[2026-08-18 21:11:17.026] [INFO ] [pid=44988] [commit] commit ok pageId=64bc8f revisionId=215f857c ms=6
+[2026-08-18 21:11:17.027] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=08_architecture slideId=64bc8f index=7 version=8 baseVersion=7 revisionId=215f857c code=0 images=[local=1 remote=0 cached=0 failed=0] ms=80
+[2026-08-18 21:11:17.028] [INFO ] [pid=44988] [sync] step=add round=4 attempt=1 pageId=09_sec3 index=8
+[2026-08-18 21:11:17.028] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=09_sec3 index=8
+[2026-08-18 21:11:17.029] [INFO ] [pid=44988] [render] start pageId=09_sec3 file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\09_sec3.slide
+[2026-08-18 21:11:17.054] [INFO ] [pid=44988] [render] ok pageId=09_sec3 slides=1 ms=25
+[2026-08-18 21:11:17.055] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:012z4lhj': {
+      id: 'rel:012z4lhj',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\66dce2bae33b941570a51451def643d6.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:11:17.061] [INFO ] [pid=44988] [commit] commit send pageId=b604ff targetIndex=8 version=9 baseVersion=8 revisionBytes=5732
+[2026-08-18 21:11:17.070] [INFO ] [pid=44988] [commit] commit ok pageId=b604ff revisionId=e80f200e ms=8
+[2026-08-18 21:11:17.072] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=09_sec3 slideId=b604ff index=8 version=9 baseVersion=8 revisionId=e80f200e code=0 images=[local=1 remote=0 cached=0 failed=0] ms=44
+[2026-08-18 21:11:17.073] [INFO ] [pid=44988] [sync] step=add round=4 attempt=1 pageId=10_capability_map index=9
+[2026-08-18 21:11:17.073] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=10_capability_map index=9
+[2026-08-18 21:11:17.074] [INFO ] [pid=44988] [render] start pageId=10_capability_map file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\10_capability_map.slide
+[2026-08-18 21:11:17.137] [INFO ] [pid=44988] [render] ok pageId=10_capability_map slides=1 ms=63
+[2026-08-18 21:11:17.138] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:00age0bk': {
+      id: 'rel:00age0bk',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\e89bbb72c312234d363c09cd20868d3c.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:11:17.143] [INFO ] [pid=44988] [commit] commit send pageId=58f9ee targetIndex=9 version=10 baseVersion=9 revisionBytes=19252
+[2026-08-18 21:11:17.150] [INFO ] [pid=44988] [commit] commit ok pageId=58f9ee revisionId=1535fe1e ms=6
+[2026-08-18 21:11:17.152] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=10_capability_map slideId=58f9ee index=9 version=10 baseVersion=9 revisionId=1535fe1e code=0 images=[local=1 remote=0 cached=0 failed=0] ms=78
+[2026-08-18 21:11:17.152] [INFO ] [pid=44988] [sync] aligned round=4 attempt=1 size=10 desired=10 pendingDirtySize=0
+[2026-08-18 21:11:17.152] [INFO ] [pid=44988] [sync] reconcile ok round=4 attempt=1 ms=361
+[2026-08-18 21:11:17.153] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:11:17.153] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:11:17.210] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=57
+[2026-08-18 21:11:17.210] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=57
+[2026-08-18 21:11:17.210] [INFO ] [pid=44988] [sync] drain end round=4 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=419
+[2026-08-18 21:11:48.984] [INFO ] [pid=44988] [watcher] event=add file=slides\12_compare.slide
+[2026-08-18 21:11:48.985] [INFO ] [pid=44988] [watcher] event=add file=slides\11_boundary.slide
+[2026-08-18 21:11:48.985] [INFO ] [pid=44988] [watcher] event=add file=slides\13_community.slide
+[2026-08-18 21:11:48.986] [INFO ] [pid=44988] [watcher] event=add file=slides\14_sec4.slide
+[2026-08-18 21:11:49.499] [INFO ] [pid=44988] [watcher] flush batch dirty=[12_compare,11_boundary,13_community,14_sec4] size=4
+[2026-08-18 21:11:49.499] [INFO ] [pid=44988] [sync] submit nextRound=5 dirty=12_compare,11_boundary,13_community,14_sec4 pendingDirtySize=4 merged=no
+[2026-08-18 21:11:49.500] [INFO ] [pid=44988] [sync] drain start round=5 pendingDirtySize=4
+[2026-08-18 21:11:49.500] [INFO ] [pid=44988] [sync] step=add round=5 attempt=1 pageId=11_boundary index=10
+[2026-08-18 21:11:49.501] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=11_boundary index=10
+[2026-08-18 21:11:49.501] [INFO ] [pid=44988] [render] start pageId=11_boundary file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\11_boundary.slide
+[2026-08-18 21:11:49.591] [INFO ] [pid=44988] [render] ok pageId=11_boundary slides=1 ms=90
+[2026-08-18 21:11:49.592] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:11:49.597] [INFO ] [pid=44988] [commit] commit send pageId=4848b3 targetIndex=10 version=11 baseVersion=10 revisionBytes=21648
+[2026-08-18 21:11:49.603] [INFO ] [pid=44988] [commit] commit ok pageId=4848b3 revisionId=e1122d9f ms=6
+[2026-08-18 21:11:49.605] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=11_boundary slideId=4848b3 index=10 version=11 baseVersion=10 revisionId=e1122d9f code=0 images=[local=0 remote=0 cached=0 failed=0] ms=104
+[2026-08-18 21:11:49.605] [INFO ] [pid=44988] [sync] step=add round=5 attempt=1 pageId=12_compare index=11
+[2026-08-18 21:11:49.605] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=12_compare index=11
+[2026-08-18 21:11:49.606] [INFO ] [pid=44988] [render] start pageId=12_compare file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\12_compare.slide
+[2026-08-18 21:11:49.704] [INFO ] [pid=44988] [render] ok pageId=12_compare slides=1 ms=98
+[2026-08-18 21:11:49.704] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:11:49.712] [INFO ] [pid=44988] [commit] commit send pageId=b51071 targetIndex=11 version=12 baseVersion=11 revisionBytes=27132
+[2026-08-18 21:11:49.723] [INFO ] [pid=44988] [commit] commit ok pageId=b51071 revisionId=84cf5b85 ms=11
+[2026-08-18 21:11:49.725] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=12_compare slideId=b51071 index=11 version=12 baseVersion=11 revisionId=84cf5b85 code=0 images=[local=0 remote=0 cached=0 failed=0] ms=120
+[2026-08-18 21:11:49.725] [INFO ] [pid=44988] [sync] step=add round=5 attempt=1 pageId=13_community index=12
+[2026-08-18 21:11:49.725] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=13_community index=12
+[2026-08-18 21:11:49.726] [INFO ] [pid=44988] [render] start pageId=13_community file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\13_community.slide
+[2026-08-18 21:11:49.785] [INFO ] [pid=44988] [render] ok pageId=13_community slides=1 ms=59
+[2026-08-18 21:11:49.786] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:11:49.795] [INFO ] [pid=44988] [commit] commit send pageId=3620cc targetIndex=12 version=13 baseVersion=12 revisionBytes=15572
+[2026-08-18 21:11:49.802] [INFO ] [pid=44988] [commit] commit ok pageId=3620cc revisionId=f39b8e8f ms=6
+[2026-08-18 21:11:49.804] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=13_community slideId=3620cc index=12 version=13 baseVersion=12 revisionId=f39b8e8f code=0 images=[local=0 remote=0 cached=0 failed=0] ms=79
+[2026-08-18 21:11:49.805] [INFO ] [pid=44988] [sync] step=add round=5 attempt=1 pageId=14_sec4 index=13
+[2026-08-18 21:11:49.805] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=14_sec4 index=13
+[2026-08-18 21:11:49.805] [INFO ] [pid=44988] [render] start pageId=14_sec4 file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\14_sec4.slide
+[2026-08-18 21:11:49.823] [INFO ] [pid=44988] [render] ok pageId=14_sec4 slides=1 ms=18
+[2026-08-18 21:11:49.823] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:012z4lhj': {
+      id: 'rel:012z4lhj',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\66dce2bae33b941570a51451def643d6.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:11:49.827] [INFO ] [pid=44988] [commit] commit send pageId=ad0a51 targetIndex=13 version=14 baseVersion=13 revisionBytes=5760
+[2026-08-18 21:11:49.832] [INFO ] [pid=44988] [commit] commit ok pageId=ad0a51 revisionId=85efb3c6 ms=4
+[2026-08-18 21:11:49.833] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=14_sec4 slideId=ad0a51 index=13 version=14 baseVersion=13 revisionId=85efb3c6 code=0 images=[local=1 remote=0 cached=0 failed=0] ms=28
+[2026-08-18 21:11:49.833] [INFO ] [pid=44988] [sync] aligned round=5 attempt=1 size=14 desired=14 pendingDirtySize=0
+[2026-08-18 21:11:49.834] [INFO ] [pid=44988] [sync] reconcile ok round=5 attempt=1 ms=334
+[2026-08-18 21:11:49.834] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:11:49.835] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:11:49.911] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=76
+[2026-08-18 21:11:49.912] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=78
+[2026-08-18 21:11:49.912] [INFO ] [pid=44988] [sync] drain end round=5 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=412
+[2026-08-18 21:12:39.825] [INFO ] [pid=44988] [watcher] event=add file=slides\15_shared_base.slide
+[2026-08-18 21:12:39.825] [INFO ] [pid=44988] [watcher] event=add file=slides\17_scene1_secure.slide
+[2026-08-18 21:12:39.826] [INFO ] [pid=44988] [watcher] event=add file=slides\16_scene1_arch.slide
+[2026-08-18 21:12:39.826] [INFO ] [pid=44988] [watcher] event=add file=slides\19_scene2_model.slide
+[2026-08-18 21:12:39.827] [INFO ] [pid=44988] [watcher] event=add file=slides\18_scene2_arch.slide
+[2026-08-18 21:12:40.339] [INFO ] [pid=44988] [watcher] flush batch dirty=[15_shared_base,17_scene1_secure,16_scene1_arch,19_scene2_model,18_scene2_arch] size=5
+[2026-08-18 21:12:40.340] [INFO ] [pid=44988] [sync] submit nextRound=6 dirty=15_shared_base,17_scene1_secure,16_scene1_arch,19_scene2_model,18_scene2_arch pendingDirtySize=5 merged=no
+[2026-08-18 21:12:40.340] [INFO ] [pid=44988] [sync] drain start round=6 pendingDirtySize=5
+[2026-08-18 21:12:40.341] [INFO ] [pid=44988] [sync] step=add round=6 attempt=1 pageId=15_shared_base index=14
+[2026-08-18 21:12:40.341] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=15_shared_base index=14
+[2026-08-18 21:12:40.342] [INFO ] [pid=44988] [render] start pageId=15_shared_base file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\15_shared_base.slide
+[2026-08-18 21:12:40.420] [INFO ] [pid=44988] [render] ok pageId=15_shared_base slides=1 ms=78
+[2026-08-18 21:12:40.421] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:00elbz1n': {
+      id: 'rel:00elbz1n',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\8401f15ed868e85e409fe0941218fba6.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:12:40.431] [INFO ] [pid=44988] [commit] commit send pageId=fdede4 targetIndex=14 version=15 baseVersion=14 revisionBytes=15216
+[2026-08-18 21:12:40.439] [INFO ] [pid=44988] [commit] commit ok pageId=fdede4 revisionId=66030544 ms=6
+[2026-08-18 21:12:40.440] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=15_shared_base slideId=fdede4 index=14 version=15 baseVersion=14 revisionId=66030544 code=0 images=[local=1 remote=0 cached=0 failed=0] ms=99
+[2026-08-18 21:12:40.441] [INFO ] [pid=44988] [sync] step=add round=6 attempt=1 pageId=16_scene1_arch index=15
+[2026-08-18 21:12:40.441] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=16_scene1_arch index=15
+[2026-08-18 21:12:40.441] [INFO ] [pid=44988] [render] start pageId=16_scene1_arch file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\16_scene1_arch.slide
+[2026-08-18 21:12:40.506] [INFO ] [pid=44988] [render] ok pageId=16_scene1_arch slides=1 ms=65
+[2026-08-18 21:12:40.507] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:00k15ib8': {
+      id: 'rel:00k15ib8',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\94635b1d84871493fcd43fa694602318.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:12:40.512] [INFO ] [pid=44988] [commit] commit send pageId=7dd0d3 targetIndex=15 version=16 baseVersion=15 revisionBytes=18168
+[2026-08-18 21:12:40.517] [INFO ] [pid=44988] [commit] commit ok pageId=7dd0d3 revisionId=f5ba80d1 ms=5
+[2026-08-18 21:12:40.518] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=16_scene1_arch slideId=7dd0d3 index=15 version=16 baseVersion=15 revisionId=f5ba80d1 code=0 images=[local=1 remote=0 cached=0 failed=0] ms=77
+[2026-08-18 21:12:40.519] [INFO ] [pid=44988] [sync] step=add round=6 attempt=1 pageId=17_scene1_secure index=16
+[2026-08-18 21:12:40.519] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=17_scene1_secure index=16
+[2026-08-18 21:12:40.520] [INFO ] [pid=44988] [render] start pageId=17_scene1_secure file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\17_scene1_secure.slide
+[2026-08-18 21:12:40.604] [INFO ] [pid=44988] [render] ok pageId=17_scene1_secure slides=1 ms=84
+[2026-08-18 21:12:40.604] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:12:40.610] [INFO ] [pid=44988] [commit] commit send pageId=9dd438 targetIndex=16 version=17 baseVersion=16 revisionBytes=21076
+[2026-08-18 21:12:40.617] [INFO ] [pid=44988] [commit] commit ok pageId=9dd438 revisionId=4c4d8111 ms=7
+[2026-08-18 21:12:40.618] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=17_scene1_secure slideId=9dd438 index=16 version=17 baseVersion=16 revisionId=4c4d8111 code=0 images=[local=0 remote=0 cached=0 failed=0] ms=99
+[2026-08-18 21:12:40.619] [INFO ] [pid=44988] [sync] step=add round=6 attempt=1 pageId=18_scene2_arch index=17
+[2026-08-18 21:12:40.619] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=18_scene2_arch index=17
+[2026-08-18 21:12:40.620] [INFO ] [pid=44988] [render] start pageId=18_scene2_arch file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\18_scene2_arch.slide
+[2026-08-18 21:12:40.678] [INFO ] [pid=44988] [render] ok pageId=18_scene2_arch slides=1 ms=58
+[2026-08-18 21:12:40.678] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:01k9a5zt': {
+      id: 'rel:01k9a5zt',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\5e25da191b8a55579f4a5f19c875822e.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:12:40.685] [INFO ] [pid=44988] [commit] commit send pageId=e2cf64 targetIndex=17 version=18 baseVersion=17 revisionBytes=17084
+[2026-08-18 21:12:40.690] [INFO ] [pid=44988] [commit] commit ok pageId=e2cf64 revisionId=5ed444b4 ms=5
+[2026-08-18 21:12:40.691] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=18_scene2_arch slideId=e2cf64 index=17 version=18 baseVersion=17 revisionId=5ed444b4 code=0 images=[local=1 remote=0 cached=0 failed=0] ms=72
+[2026-08-18 21:12:40.692] [INFO ] [pid=44988] [sync] step=add round=6 attempt=1 pageId=19_scene2_model index=18
+[2026-08-18 21:12:40.692] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=19_scene2_model index=18
+[2026-08-18 21:12:40.692] [INFO ] [pid=44988] [render] start pageId=19_scene2_model file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\19_scene2_model.slide
+[2026-08-18 21:12:40.773] [INFO ] [pid=44988] [render] ok pageId=19_scene2_model slides=1 ms=81
+[2026-08-18 21:12:40.774] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:12:40.781] [INFO ] [pid=44988] [commit] commit send pageId=5adeb1 targetIndex=18 version=19 baseVersion=18 revisionBytes=23784
+[2026-08-18 21:12:40.789] [INFO ] [pid=44988] [commit] commit ok pageId=5adeb1 revisionId=18a99daf ms=8
+[2026-08-18 21:12:40.791] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=19_scene2_model slideId=5adeb1 index=18 version=19 baseVersion=18 revisionId=18a99daf code=0 images=[local=0 remote=0 cached=0 failed=0] ms=99
+[2026-08-18 21:12:40.791] [INFO ] [pid=44988] [sync] aligned round=6 attempt=1 size=19 desired=19 pendingDirtySize=0
+[2026-08-18 21:12:40.791] [INFO ] [pid=44988] [sync] reconcile ok round=6 attempt=1 ms=450
+[2026-08-18 21:12:40.792] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:12:40.792] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:12:40.874] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=82
+[2026-08-18 21:12:40.874] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=82
+[2026-08-18 21:12:40.874] [INFO ] [pid=44988] [sync] drain end round=6 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=534
+[2026-08-18 21:13:17.416] [INFO ] [pid=44988] [watcher] event=add file=slides\20_sec5.slide
+[2026-08-18 21:13:17.432] [INFO ] [pid=44988] [watcher] event=add file=slides\21_roadmap.slide
+[2026-08-18 21:13:17.433] [INFO ] [pid=44988] [watcher] event=add file=slides\23_gap.slide
+[2026-08-18 21:13:17.433] [INFO ] [pid=44988] [watcher] event=add file=slides\22_risk.slide
+[2026-08-18 21:13:17.434] [INFO ] [pid=44988] [watcher] event=add file=slides\24_ending.slide
+[2026-08-18 21:13:17.949] [INFO ] [pid=44988] [watcher] flush batch dirty=[20_sec5,21_roadmap,23_gap,22_risk,24_ending] size=5
+[2026-08-18 21:13:17.950] [INFO ] [pid=44988] [sync] submit nextRound=7 dirty=20_sec5,21_roadmap,23_gap,22_risk,24_ending pendingDirtySize=5 merged=no
+[2026-08-18 21:13:17.950] [INFO ] [pid=44988] [sync] drain start round=7 pendingDirtySize=5
+[2026-08-18 21:13:17.950] [INFO ] [pid=44988] [sync] step=add round=7 attempt=1 pageId=20_sec5 index=19
+[2026-08-18 21:13:17.951] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=20_sec5 index=19
+[2026-08-18 21:13:17.951] [INFO ] [pid=44988] [render] start pageId=20_sec5 file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\20_sec5.slide
+[2026-08-18 21:13:17.969] [INFO ] [pid=44988] [render] ok pageId=20_sec5 slides=1 ms=18
+[2026-08-18 21:13:17.970] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:00gblxem': {
+      id: 'rel:00gblxem',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\c3953a770fed95d1f161d4e6f98ef036.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:13:17.975] [INFO ] [pid=44988] [commit] commit send pageId=6a7bc1 targetIndex=19 version=20 baseVersion=19 revisionBytes=5884
+[2026-08-18 21:13:17.980] [INFO ] [pid=44988] [commit] commit ok pageId=6a7bc1 revisionId=f403864a ms=4
+[2026-08-18 21:13:17.982] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=20_sec5 slideId=6a7bc1 index=19 version=20 baseVersion=19 revisionId=f403864a code=0 images=[local=1 remote=0 cached=0 failed=0] ms=31
+[2026-08-18 21:13:17.983] [INFO ] [pid=44988] [sync] step=add round=7 attempt=1 pageId=21_roadmap index=20
+[2026-08-18 21:13:17.983] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=21_roadmap index=20
+[2026-08-18 21:13:17.984] [INFO ] [pid=44988] [render] start pageId=21_roadmap file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\21_roadmap.slide
+[2026-08-18 21:13:18.038] [INFO ] [pid=44988] [render] ok pageId=21_roadmap slides=1 ms=54
+[2026-08-18 21:13:18.038] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:00cmnn7p': {
+      id: 'rel:00cmnn7p',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\7b8a22b87284697ea3fa72a7db28f87d.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:13:18.043] [INFO ] [pid=44988] [commit] commit send pageId=472302 targetIndex=20 version=21 baseVersion=20 revisionBytes=15852
+[2026-08-18 21:13:18.050] [INFO ] [pid=44988] [commit] commit ok pageId=472302 revisionId=f0b29cc1 ms=6
+[2026-08-18 21:13:18.052] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=21_roadmap slideId=472302 index=20 version=21 baseVersion=20 revisionId=f0b29cc1 code=0 images=[local=1 remote=0 cached=0 failed=0] ms=69
+[2026-08-18 21:13:18.052] [INFO ] [pid=44988] [sync] step=add round=7 attempt=1 pageId=22_risk index=21
+[2026-08-18 21:13:18.052] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=22_risk index=21
+[2026-08-18 21:13:18.053] [INFO ] [pid=44988] [render] start pageId=22_risk file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\22_risk.slide
+[2026-08-18 21:13:18.106] [INFO ] [pid=44988] [render] ok pageId=22_risk slides=1 ms=53
+[2026-08-18 21:13:18.107] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:01ry6mnx': {
+      id: 'rel:01ry6mnx',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\b6871ea4d3639d354e825999a2fd0fae.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:13:18.111] [INFO ] [pid=44988] [commit] commit send pageId=adbfa1 targetIndex=21 version=22 baseVersion=21 revisionBytes=19080
+[2026-08-18 21:13:18.117] [INFO ] [pid=44988] [commit] commit ok pageId=adbfa1 revisionId=e2c79a98 ms=6
+[2026-08-18 21:13:18.119] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=22_risk slideId=adbfa1 index=21 version=22 baseVersion=21 revisionId=e2c79a98 code=0 images=[local=1 remote=0 cached=0 failed=0] ms=67
+[2026-08-18 21:13:18.119] [INFO ] [pid=44988] [sync] step=add round=7 attempt=1 pageId=23_gap index=22
+[2026-08-18 21:13:18.120] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=23_gap index=22
+[2026-08-18 21:13:18.120] [INFO ] [pid=44988] [render] start pageId=23_gap file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\23_gap.slide
+[2026-08-18 21:13:18.187] [INFO ] [pid=44988] [render] ok pageId=23_gap slides=1 ms=67
+[2026-08-18 21:13:18.187] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:13:18.194] [INFO ] [pid=44988] [commit] commit send pageId=767fc3 targetIndex=22 version=23 baseVersion=22 revisionBytes=20252
+[2026-08-18 21:13:18.202] [INFO ] [pid=44988] [commit] commit ok pageId=767fc3 revisionId=e0003dc6 ms=7
+[2026-08-18 21:13:18.204] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=23_gap slideId=767fc3 index=22 version=23 baseVersion=22 revisionId=e0003dc6 code=0 images=[local=0 remote=0 cached=0 failed=0] ms=84
+[2026-08-18 21:13:18.205] [INFO ] [pid=44988] [sync] step=add round=7 attempt=1 pageId=24_ending index=23
+[2026-08-18 21:13:18.205] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=24_ending index=23
+[2026-08-18 21:13:18.205] [INFO ] [pid=44988] [render] start pageId=24_ending file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\24_ending.slide
+[2026-08-18 21:13:18.236] [INFO ] [pid=44988] [render] ok pageId=24_ending slides=1 ms=31
+[2026-08-18 21:13:18.236] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:00vceo3r': {
+      id: 'rel:00vceo3r',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\4a3c96d73da29c19691fc3fc48b2e4e1.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:13:18.242] [INFO ] [pid=44988] [commit] commit send pageId=2ab99e targetIndex=23 version=24 baseVersion=23 revisionBytes=9496
+[2026-08-18 21:13:18.247] [INFO ] [pid=44988] [commit] commit ok pageId=2ab99e revisionId=26a67bf9 ms=5
+[2026-08-18 21:13:18.248] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=24_ending slideId=2ab99e index=23 version=24 baseVersion=23 revisionId=26a67bf9 code=0 images=[local=1 remote=0 cached=0 failed=0] ms=43
+[2026-08-18 21:13:18.249] [INFO ] [pid=44988] [sync] aligned round=7 attempt=1 size=24 desired=24 pendingDirtySize=0
+[2026-08-18 21:13:18.249] [INFO ] [pid=44988] [sync] reconcile ok round=7 attempt=1 ms=299
+[2026-08-18 21:13:18.250] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:13:18.250] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:13:18.356] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=106
+[2026-08-18 21:13:18.357] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=107
+[2026-08-18 21:13:18.357] [INFO ] [pid=44988] [sync] drain end round=7 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=407
+[2026-08-18 21:13:32.284] [INFO ] [pid=44988] [watcher] event=change file=slides\20_sec5.slide
+[2026-08-18 21:13:32.791] [INFO ] [pid=44988] [watcher] flush batch dirty=[20_sec5] size=1
+[2026-08-18 21:13:32.791] [INFO ] [pid=44988] [sync] submit nextRound=8 dirty=20_sec5 pendingDirtySize=1 merged=no
+[2026-08-18 21:13:32.792] [INFO ] [pid=44988] [sync] drain start round=8 pendingDirtySize=1
+[2026-08-18 21:13:32.792] [INFO ] [pid=44988] [sync] step=remove-dirty round=8 attempt=1 pageId=20_sec5 index=19
+[2026-08-18 21:13:32.792] [INFO ] [pid=44988] [backend-ops] removeSlideAt start index=19
+[2026-08-18 21:13:32.796] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide send url=http://127.0.0.1:39099/mcp args={"file_id":"sid_msyojjx7_r89jzycd","page_index":19}
+[2026-08-18 21:13:32.799] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide ok ms=2
+[2026-08-18 21:13:32.799] [INFO ] [pid=44988] [backend-ops] removeSlideAt ok index=19 serverVersion=25 ms=7
+[2026-08-18 21:13:32.800] [INFO ] [pid=44988] [sync] step=add round=8 attempt=1 pageId=20_sec5 index=19
+[2026-08-18 21:13:32.800] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=20_sec5 index=19
+[2026-08-18 21:13:32.800] [INFO ] [pid=44988] [render] start pageId=20_sec5 file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\20_sec5.slide
+[2026-08-18 21:13:32.829] [INFO ] [pid=44988] [render] ok pageId=20_sec5 slides=1 ms=29
+[2026-08-18 21:13:32.829] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:012z4lhj': {
+      id: 'rel:012z4lhj',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\66dce2bae33b941570a51451def643d6.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:13:32.837] [INFO ] [pid=44988] [commit] commit send pageId=103ccc targetIndex=19 version=25 baseVersion=25 revisionBytes=5860
+[2026-08-18 21:13:32.841] [INFO ] [pid=44988] [commit] commit ok pageId=103ccc revisionId=3162a5fa ms=4
+[2026-08-18 21:13:32.843] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=20_sec5 slideId=103ccc index=19 version=25 baseVersion=25 revisionId=3162a5fa code=0 images=[local=1 remote=0 cached=0 failed=0] ms=43
+[2026-08-18 21:13:32.843] [INFO ] [pid=44988] [sync] aligned round=8 attempt=1 size=24 desired=24 pendingDirtySize=0
+[2026-08-18 21:13:32.843] [INFO ] [pid=44988] [sync] reconcile ok round=8 attempt=1 ms=51
+[2026-08-18 21:13:32.844] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:13:32.844] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:13:32.930] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=86
+[2026-08-18 21:13:32.931] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=87
+[2026-08-18 21:13:32.931] [INFO ] [pid=44988] [sync] drain end round=8 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=139
+[2026-08-18 21:13:37.160] [INFO ] [pid=44988] [watcher] event=change file=slides\16_scene1_arch.slide
+[2026-08-18 21:13:37.161] [INFO ] [pid=44988] [watcher] event=change file=slides\18_scene2_arch.slide
+[2026-08-18 21:13:37.666] [INFO ] [pid=44988] [watcher] flush batch dirty=[16_scene1_arch,18_scene2_arch] size=2
+[2026-08-18 21:13:37.666] [INFO ] [pid=44988] [sync] submit nextRound=9 dirty=16_scene1_arch,18_scene2_arch pendingDirtySize=2 merged=no
+[2026-08-18 21:13:37.666] [INFO ] [pid=44988] [sync] drain start round=9 pendingDirtySize=2
+[2026-08-18 21:13:37.667] [INFO ] [pid=44988] [sync] step=remove-dirty round=9 attempt=1 pageId=16_scene1_arch index=15
+[2026-08-18 21:13:37.667] [INFO ] [pid=44988] [backend-ops] removeSlideAt start index=15
+[2026-08-18 21:13:37.670] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide send url=http://127.0.0.1:39099/mcp args={"file_id":"sid_msyojjx7_r89jzycd","page_index":15}
+[2026-08-18 21:13:37.672] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide ok ms=2
+[2026-08-18 21:13:37.673] [INFO ] [pid=44988] [backend-ops] removeSlideAt ok index=15 serverVersion=27 ms=6
+[2026-08-18 21:13:37.673] [INFO ] [pid=44988] [sync] step=remove-dirty round=9 attempt=1 pageId=18_scene2_arch index=16
+[2026-08-18 21:13:37.674] [INFO ] [pid=44988] [backend-ops] removeSlideAt start index=16
+[2026-08-18 21:13:37.676] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide send url=http://127.0.0.1:39099/mcp args={"file_id":"sid_msyojjx7_r89jzycd","page_index":16}
+[2026-08-18 21:13:37.678] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide ok ms=2
+[2026-08-18 21:13:37.679] [INFO ] [pid=44988] [backend-ops] removeSlideAt ok index=16 serverVersion=28 ms=5
+[2026-08-18 21:13:37.679] [INFO ] [pid=44988] [sync] step=add round=9 attempt=1 pageId=16_scene1_arch index=15
+[2026-08-18 21:13:37.679] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=16_scene1_arch index=15
+[2026-08-18 21:13:37.680] [INFO ] [pid=44988] [render] start pageId=16_scene1_arch file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\16_scene1_arch.slide
+[2026-08-18 21:13:37.739] [INFO ] [pid=44988] [render] ok pageId=16_scene1_arch slides=1 ms=59
+[2026-08-18 21:13:37.740] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:012te8gr': {
+      id: 'rel:012te8gr',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\216fd99a2355a8a073e161966ee492ba.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:13:37.746] [INFO ] [pid=44988] [commit] commit send pageId=ecc53b targetIndex=15 version=26 baseVersion=28 revisionBytes=18116
+[2026-08-18 21:13:37.751] [INFO ] [pid=44988] [commit] commit ok pageId=ecc53b revisionId=2f86de7e ms=5
+[2026-08-18 21:13:37.752] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=16_scene1_arch slideId=ecc53b index=15 version=26 baseVersion=28 revisionId=2f86de7e code=0 images=[local=1 remote=0 cached=0 failed=0] ms=73
+[2026-08-18 21:13:37.753] [INFO ] [pid=44988] [sync] step=add round=9 attempt=1 pageId=18_scene2_arch index=17
+[2026-08-18 21:13:37.753] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=18_scene2_arch index=17
+[2026-08-18 21:13:37.753] [INFO ] [pid=44988] [render] start pageId=18_scene2_arch file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\18_scene2_arch.slide
+[2026-08-18 21:13:37.796] [INFO ] [pid=44988] [render] ok pageId=18_scene2_arch slides=1 ms=43
+[2026-08-18 21:13:37.796] [INFO ] [pid=44988] [render] renderSlideData result.resources={
+  images: {
+    'rel:01islgb9': {
+      id: 'rel:01islgb9',
+      src: 'E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\.cache\\media\\images\\b7140d6ef1266a932e78c92c66f058d0.svg'
+    }
+  },
+  videos: {},
+  audios: {},
+  fonts: {}
+}
+[2026-08-18 21:13:37.801] [INFO ] [pid=44988] [commit] commit send pageId=bbafaa targetIndex=17 version=27 baseVersion=29 revisionBytes=16832
+[2026-08-18 21:13:37.807] [INFO ] [pid=44988] [commit] commit ok pageId=bbafaa revisionId=b7470d63 ms=6
+[2026-08-18 21:13:37.809] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=18_scene2_arch slideId=bbafaa index=17 version=27 baseVersion=29 revisionId=b7470d63 code=0 images=[local=1 remote=0 cached=0 failed=0] ms=56
+[2026-08-18 21:13:37.809] [INFO ] [pid=44988] [sync] aligned round=9 attempt=1 size=24 desired=24 pendingDirtySize=0
+[2026-08-18 21:13:37.810] [INFO ] [pid=44988] [sync] reconcile ok round=9 attempt=1 ms=143
+[2026-08-18 21:13:37.810] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:13:37.810] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:13:37.915] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=105
+[2026-08-18 21:13:37.915] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=105
+[2026-08-18 21:13:37.916] [INFO ] [pid=44988] [sync] drain end round=9 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=250
+=== boot pid=64496 ts=2026-08-18 21:13:46.206 cwd=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt argv=C:\Users\zhouw\.workbuddy\binaries\node\versions\22.22.2\node_modules\@tencent\slidep\dist\slidep-validate.js --all --project "E:/ZhuoMian/deepseek harness/dsh_leadership_ppt" ===
+[2026-08-18 21:13:46.205] [INFO ] [pid=64496] [validate] --all mode: found 24 files in E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides
+[2026-08-18 21:13:46.207] [INFO ] [pid=64496] [validate] batch start files=24 checkOverflow=true
+[2026-08-18 21:13:47.733] [INFO ] [pid=64496] [validate] batch done total=24 passed=23 failed=1 ms=1528
+[2026-08-18 21:14:18.269] [INFO ] [pid=44988] [watcher] event=change file=slides\07_profile.slide
+[2026-08-18 21:14:18.771] [INFO ] [pid=44988] [watcher] flush batch dirty=[07_profile] size=1
+[2026-08-18 21:14:18.772] [INFO ] [pid=44988] [sync] submit nextRound=10 dirty=07_profile pendingDirtySize=1 merged=no
+[2026-08-18 21:14:18.772] [INFO ] [pid=44988] [sync] drain start round=10 pendingDirtySize=1
+[2026-08-18 21:14:18.773] [INFO ] [pid=44988] [sync] step=remove-dirty round=10 attempt=1 pageId=07_profile index=6
+[2026-08-18 21:14:18.773] [INFO ] [pid=44988] [backend-ops] removeSlideAt start index=6
+[2026-08-18 21:14:18.775] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide send url=http://127.0.0.1:39099/mcp args={"file_id":"sid_msyojjx7_r89jzycd","page_index":6}
+[2026-08-18 21:14:18.778] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide ok ms=2
+[2026-08-18 21:14:18.778] [INFO ] [pid=44988] [backend-ops] removeSlideAt ok index=6 serverVersion=31 ms=5
+[2026-08-18 21:14:18.778] [INFO ] [pid=44988] [sync] step=add round=10 attempt=1 pageId=07_profile index=6
+[2026-08-18 21:14:18.779] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=07_profile index=6
+[2026-08-18 21:14:18.779] [INFO ] [pid=44988] [render] start pageId=07_profile file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\07_profile.slide
+[2026-08-18 21:14:18.860] [INFO ] [pid=44988] [render] ok pageId=07_profile slides=1 ms=81
+[2026-08-18 21:14:18.861] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:14:18.868] [INFO ] [pid=44988] [commit] commit send pageId=438eb0 targetIndex=6 version=28 baseVersion=31 revisionBytes=26552
+[2026-08-18 21:14:18.875] [INFO ] [pid=44988] [commit] commit ok pageId=438eb0 revisionId=eb6f08ce ms=6
+[2026-08-18 21:14:18.876] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=07_profile slideId=438eb0 index=6 version=28 baseVersion=31 revisionId=eb6f08ce code=0 images=[local=0 remote=0 cached=0 failed=0] ms=97
+[2026-08-18 21:14:18.877] [INFO ] [pid=44988] [sync] aligned round=10 attempt=1 size=24 desired=24 pendingDirtySize=0
+[2026-08-18 21:14:18.877] [INFO ] [pid=44988] [sync] reconcile ok round=10 attempt=1 ms=104
+[2026-08-18 21:14:18.877] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:14:18.878] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:14:18.987] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=109
+[2026-08-18 21:14:18.988] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=111
+[2026-08-18 21:14:18.988] [INFO ] [pid=44988] [sync] drain end round=10 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=216
+=== boot pid=64172 ts=2026-08-18 21:14:26.898 cwd=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt argv=C:\Users\zhouw\.workbuddy\binaries\node\versions\22.22.2\node_modules\@tencent\slidep\dist\slidep-validate.js --all --project "E:/ZhuoMian/deepseek harness/dsh_leadership_ppt" ===
+[2026-08-18 21:14:26.897] [INFO ] [pid=64172] [validate] --all mode: found 24 files in E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides
+[2026-08-18 21:14:26.899] [INFO ] [pid=64172] [validate] batch start files=24 checkOverflow=true
+[2026-08-18 21:14:28.379] [INFO ] [pid=64172] [validate] batch done total=24 passed=23 failed=1 ms=1482
+[2026-08-18 21:14:48.849] [INFO ] [pid=44988] [watcher] event=change file=slides\07_profile.slide
+[2026-08-18 21:14:49.362] [INFO ] [pid=44988] [watcher] flush batch dirty=[07_profile] size=1
+[2026-08-18 21:14:49.362] [INFO ] [pid=44988] [sync] submit nextRound=11 dirty=07_profile pendingDirtySize=1 merged=no
+[2026-08-18 21:14:49.363] [INFO ] [pid=44988] [sync] drain start round=11 pendingDirtySize=1
+[2026-08-18 21:14:49.363] [INFO ] [pid=44988] [sync] step=remove-dirty round=11 attempt=1 pageId=07_profile index=6
+[2026-08-18 21:14:49.363] [INFO ] [pid=44988] [backend-ops] removeSlideAt start index=6
+[2026-08-18 21:14:49.366] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide send url=http://127.0.0.1:39099/mcp args={"file_id":"sid_msyojjx7_r89jzycd","page_index":6}
+[2026-08-18 21:14:49.368] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide ok ms=2
+[2026-08-18 21:14:49.368] [INFO ] [pid=44988] [backend-ops] removeSlideAt ok index=6 serverVersion=33 ms=5
+[2026-08-18 21:14:49.369] [INFO ] [pid=44988] [sync] step=add round=11 attempt=1 pageId=07_profile index=6
+[2026-08-18 21:14:49.369] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=07_profile index=6
+[2026-08-18 21:14:49.369] [INFO ] [pid=44988] [render] start pageId=07_profile file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\07_profile.slide
+[2026-08-18 21:14:49.454] [INFO ] [pid=44988] [render] ok pageId=07_profile slides=1 ms=85
+[2026-08-18 21:14:49.454] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:14:49.464] [INFO ] [pid=44988] [commit] commit send pageId=4e08d3 targetIndex=6 version=29 baseVersion=33 revisionBytes=26516
+[2026-08-18 21:14:49.471] [INFO ] [pid=44988] [commit] commit ok pageId=4e08d3 revisionId=7a7baabf ms=6
+[2026-08-18 21:14:49.473] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=07_profile slideId=4e08d3 index=6 version=29 baseVersion=33 revisionId=7a7baabf code=0 images=[local=0 remote=0 cached=0 failed=0] ms=104
+[2026-08-18 21:14:49.474] [INFO ] [pid=44988] [sync] aligned round=11 attempt=1 size=24 desired=24 pendingDirtySize=0
+[2026-08-18 21:14:49.474] [INFO ] [pid=44988] [sync] reconcile ok round=11 attempt=1 ms=111
+[2026-08-18 21:14:49.474] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:14:49.475] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:14:49.562] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=87
+[2026-08-18 21:14:49.563] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=89
+[2026-08-18 21:14:49.563] [INFO ] [pid=44988] [sync] drain end round=11 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=200
+=== boot pid=5136 ts=2026-08-18 21:14:57.121 cwd=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt argv=C:\Users\zhouw\.workbuddy\binaries\node\versions\22.22.2\node_modules\@tencent\slidep\dist\slidep-validate.js --all --project "E:/ZhuoMian/deepseek harness/dsh_leadership_ppt" ===
+[2026-08-18 21:14:57.120] [INFO ] [pid=5136] [validate] --all mode: found 24 files in E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides
+[2026-08-18 21:14:57.122] [INFO ] [pid=5136] [validate] batch start files=24 checkOverflow=true
+[2026-08-18 21:14:58.683] [INFO ] [pid=5136] [validate] batch done total=24 passed=23 failed=1 ms=1563
+[2026-08-18 21:15:15.934] [INFO ] [pid=44988] [watcher] event=change file=slides\07_profile.slide
+[2026-08-18 21:15:16.450] [INFO ] [pid=44988] [watcher] flush batch dirty=[07_profile] size=1
+[2026-08-18 21:15:16.451] [INFO ] [pid=44988] [sync] submit nextRound=12 dirty=07_profile pendingDirtySize=1 merged=no
+[2026-08-18 21:15:16.451] [INFO ] [pid=44988] [sync] drain start round=12 pendingDirtySize=1
+[2026-08-18 21:15:16.452] [INFO ] [pid=44988] [sync] step=remove-dirty round=12 attempt=1 pageId=07_profile index=6
+[2026-08-18 21:15:16.452] [INFO ] [pid=44988] [backend-ops] removeSlideAt start index=6
+[2026-08-18 21:15:16.456] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide send url=http://127.0.0.1:39099/mcp args={"file_id":"sid_msyojjx7_r89jzycd","page_index":6}
+[2026-08-18 21:15:16.459] [INFO ] [pid=44988] [mcp] mcp:slide_remove_slide ok ms=3
+[2026-08-18 21:15:16.459] [INFO ] [pid=44988] [backend-ops] removeSlideAt ok index=6 serverVersion=35 ms=7
+[2026-08-18 21:15:16.460] [INFO ] [pid=44988] [sync] step=add round=12 attempt=1 pageId=07_profile index=6
+[2026-08-18 21:15:16.460] [INFO ] [pid=44988] [backend-ops] addSlideAt start pageId=07_profile index=6
+[2026-08-18 21:15:16.460] [INFO ] [pid=44988] [render] start pageId=07_profile file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides\07_profile.slide
+[2026-08-18 21:15:16.586] [INFO ] [pid=44988] [render] ok pageId=07_profile slides=1 ms=126
+[2026-08-18 21:15:16.586] [INFO ] [pid=44988] [render] renderSlideData result.resources={ images: {}, videos: {}, audios: {}, fonts: {} }
+[2026-08-18 21:15:16.602] [INFO ] [pid=44988] [commit] commit send pageId=44acb4 targetIndex=6 version=30 baseVersion=35 revisionBytes=30664
+[2026-08-18 21:15:16.609] [INFO ] [pid=44988] [commit] commit ok pageId=44acb4 revisionId=26901be1 ms=6
+[2026-08-18 21:15:16.610] [INFO ] [pid=44988] [backend-ops] addSlideAt ok pageId=07_profile slideId=44acb4 index=6 version=30 baseVersion=35 revisionId=26901be1 code=0 images=[local=0 remote=0 cached=0 failed=0] ms=150
+[2026-08-18 21:15:16.611] [INFO ] [pid=44988] [sync] aligned round=12 attempt=1 size=24 desired=24 pendingDirtySize=0
+[2026-08-18 21:15:16.611] [INFO ] [pid=44988] [sync] reconcile ok round=12 attempt=1 ms=159
+[2026-08-18 21:15:16.611] [INFO ] [pid=44988] [backend-ops] save start file=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:15:16.611] [INFO ] [pid=44988] [commit] save send filePath=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx
+[2026-08-18 21:15:16.704] [INFO ] [pid=44988] [commit] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=92
+[2026-08-18 21:15:16.704] [INFO ] [pid=44988] [backend-ops] save ok file_path=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\dsh_leadership_ppt.pptx ms=93
+[2026-08-18 21:15:16.705] [INFO ] [pid=44988] [sync] drain end round=12 reconciles=1 mergedSubmits=1 pendingDirtySize=0 ms=254
+=== boot pid=48488 ts=2026-08-18 21:15:23.660 cwd=E:\ZhuoMian\deepseek harness\dsh_leadership_ppt argv=C:\Users\zhouw\.workbuddy\binaries\node\versions\22.22.2\node_modules\@tencent\slidep\dist\slidep-validate.js --all --project "E:/ZhuoMian/deepseek harness/dsh_leadership_ppt" ===
+[2026-08-18 21:15:23.659] [INFO ] [pid=48488] [validate] --all mode: found 24 files in E:\ZhuoMian\deepseek harness\dsh_leadership_ppt\slides
+[2026-08-18 21:15:23.661] [INFO ] [pid=48488] [validate] batch start files=24 checkOverflow=true
+[2026-08-18 21:15:25.196] [INFO ] [pid=48488] [validate] batch done total=24 passed=24 failed=0 ms=1537

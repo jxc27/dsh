@@ -1,0 +1,26 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', position: 'relative', display: 'flex' }}>
+  <Box style={{ width: 360, background: 'linear-gradient(135deg, #1D4ED8 0%, #06B6D4 100%)', padding: 64, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 18, color: '#D6E4FF', letterSpacing: 4 }}>CONTENTS</Text>
+    <Text style={{ fontSize: 52, fontWeight: 'bold', color: '#FFFFFF', marginTop: 10 }}>目录</Text>
+    <Box style={{ width: 80, height: 5, background: '#FFFFFF', marginTop: 20, borderRadius: 3 }} />
+    <Text style={{ fontSize: 16, color: '#D6E4FF', marginTop: 24, lineHeight: 1.6 }}>从机会判断到落地路线，<br/>五个章节讲清一件事：<br/>为什么现在该低成本卡位。</Text>
+  </Box>
+  <Box style={{ flex: 1, padding: '56px 64px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+    {[
+      ['01', '机会与趋势', '大模型 × 视讯 × 国产化三浪叠加，为什么是现在', 'P03–05'],
+      ['02', '项目是什么', 'DeepSeek Harness 官方画像与核心架构理念', 'P06–08'],
+      ['03', '核心能力', '能力图谱、边界、与主流框架的差异、成熟度', 'P09–13'],
+      ['04', '视讯赋能与落地', '会议控制（涉密）与监控预警两个场景方案', 'P14–19'],
+      ['05', '路线图与建议', 'P0/P1/P2 路线、投入产出、风险与能力补强', 'P20–24'],
+    ].map(([no, title, desc, pg], i) => (
+      <Box key={no} style={{ display: 'flex', alignItems: 'center', gap: 24, padding: '14px 0', borderBottom: i < 4 ? '1px solid #E2E8F0' : 'none' }}>
+        <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#1D4ED8', width: 70 }}>{no}</Text>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#0F172A' }}>{title}</Text>
+          <Text style={{ fontSize: 17, color: '#475569', marginTop: 4 }}>{desc}</Text>
+        </Box>
+        <Text style={{ fontSize: 16, color: '#94A3B8' }}>{pg}</Text>
+      </Box>
+    ))}
+  </Box>
+</Slide>

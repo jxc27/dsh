@@ -1,0 +1,29 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', display: 'flex', flexDirection: 'column' }}>
+  <Box style={{ height: 120, paddingLeft: 64, paddingRight: 64, paddingTop: 22, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0F172A' }}>你目前差的能力与补强</Text>
+    <Box style={{ width: 70, height: 5, background: 'linear-gradient(90deg,#1D4ED8,#06B6D4)', marginTop: 10, borderRadius: 3 }} />
+  </Box>
+  <Box style={{ flex: 1, paddingLeft: 64, paddingRight: 64, display: 'flex', gap: 28, alignItems: 'stretch' }}>
+    <Box style={{ width: '32%', background: 'linear-gradient(135deg,#1D4ED8,#06B6D4)', borderRadius: 14, padding: 32, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+      <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.4 }}>不是从零开始</Text>
+      <Text style={{ fontSize: 17, color: '#D6E4FF', marginTop: 16, lineHeight: 1.6 }}>视讯经验 + 后端功底是底牌。只需补 4 块轻量能力，预计 6–8 周即可独立跑通 POC。</Text>
+    </Box>
+    <Box style={{ width: '68%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+      {[
+        ['P0 必须补', 'TypeScript/Node.js · Cordis 插件机制 · LLM/Agent 基础认知（2–3 周/项）'],
+        ['P1 重要', '私有化模型部署（vLLM/Ollama）· 视觉/多模态桥接（接 Qwen3-VL）'],
+        ['P2 进阶', '安全加固/国产化 · 可观测审计设计 · 性能与成本优化（持续）'],
+      ].map(([t, d], i) => (
+        <Box key={i} style={{ background: '#F1F5F9', borderRadius: 12, padding: '14px 20px', borderLeft: '5px solid #1D4ED8', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1D4ED8' }}>{t}</Text>
+          <Text style={{ fontSize: 17, color: '#475569', marginTop: 4, lineHeight: 1.5 }}>{d}</Text>
+        </Box>
+      ))}
+      <Text style={{ fontSize: 17, color: '#1D4ED8', fontWeight: 'bold' }}>这些能力会持续复用，是未来 3–5 年的核心竞争力。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 60, paddingLeft: 64, paddingRight: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#475569' }}>DeepSeek Harness · 视讯行业落地战略汇报</Text>
+    <Text style={{ fontSize: 14, color: '#475569' }}>23 / 24</Text>
+  </Box>
+</Slide>

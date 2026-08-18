@@ -1,0 +1,125 @@
+{
+  "filePath": "E:\\ZhuoMian\\deepseek harness\\dsh_leadership_ppt\\dsh_leadership_ppt.pptx",
+  "lastCommit": {
+    "01_cover": {
+      "revisionId": "0fcc5bfcd8cd59221894219f8a943fcda34551e9",
+      "version": 1,
+      "at": "2026-08-18 21:10:17.912"
+    },
+    "02_catalog": {
+      "revisionId": "02e6fc874e7bc4722ebe94c667acd5df18ca69c5",
+      "version": 2,
+      "at": "2026-08-18 21:10:18.072"
+    },
+    "03_sec1": {
+      "revisionId": "22c6af7b7e914fdfdd94fb98434339f1f0b2c49d",
+      "version": 3,
+      "at": "2026-08-18 21:10:43.445"
+    },
+    "04_three_waves": {
+      "revisionId": "9782a81e44c09314279f8748448211be7b105c1f",
+      "version": 4,
+      "at": "2026-08-18 21:10:43.556"
+    },
+    "05_window": {
+      "revisionId": "f8fb30836188d20df694bcb2e16f2a82be31f499",
+      "version": 5,
+      "at": "2026-08-18 21:10:43.644"
+    },
+    "06_sec2": {
+      "revisionId": "62402c7a1d983a93b1a1cf0f1d737fd95067085f",
+      "version": 6,
+      "at": "2026-08-18 21:10:43.682"
+    },
+    "07_profile": {
+      "revisionId": "26901be155932e1464995376848b6d67789d015b",
+      "version": 30,
+      "at": "2026-08-18 21:15:16.609"
+    },
+    "08_architecture": {
+      "revisionId": "215f857cbada86bca4e3423845a132338d5c054e",
+      "version": 8,
+      "at": "2026-08-18 21:11:17.026"
+    },
+    "09_sec3": {
+      "revisionId": "e80f200ec83aacacc9172f31a5170089c581cba9",
+      "version": 9,
+      "at": "2026-08-18 21:11:17.071"
+    },
+    "10_capability_map": {
+      "revisionId": "1535fe1e65ce860609a2ae5d6afeb4de376046b1",
+      "version": 10,
+      "at": "2026-08-18 21:11:17.151"
+    },
+    "11_boundary": {
+      "revisionId": "e1122d9f114d4ebdb474448ed11650b5c3bf3a1e",
+      "version": 11,
+      "at": "2026-08-18 21:11:49.604"
+    },
+    "12_compare": {
+      "revisionId": "84cf5b850de4f46b31e0290a27352c2c75ca2de9",
+      "version": 12,
+      "at": "2026-08-18 21:11:49.724"
+    },
+    "13_community": {
+      "revisionId": "f39b8e8f49788b64521cbf19afa7563263fde819",
+      "version": 13,
+      "at": "2026-08-18 21:11:49.803"
+    },
+    "14_sec4": {
+      "revisionId": "85efb3c6b78647cbc3c170b9ae937c8159a990b9",
+      "version": 14,
+      "at": "2026-08-18 21:11:49.832"
+    },
+    "15_shared_base": {
+      "revisionId": "66030544ae426ad9e2ca96f3c6a3dbaa2ff6938f",
+      "version": 15,
+      "at": "2026-08-18 21:12:40.439"
+    },
+    "16_scene1_arch": {
+      "revisionId": "2f86de7e20d838489ef6e7d7f90c853447bd7b5a",
+      "version": 26,
+      "at": "2026-08-18 21:13:37.751"
+    },
+    "17_scene1_secure": {
+      "revisionId": "4c4d8111f7e373488b7af03de1d1552e38ab5e92",
+      "version": 17,
+      "at": "2026-08-18 21:12:40.617"
+    },
+    "18_scene2_arch": {
+      "revisionId": "b7470d63632f0c2fa76e0dde8776c7e4d7001608",
+      "version": 27,
+      "at": "2026-08-18 21:13:37.808"
+    },
+    "19_scene2_model": {
+      "revisionId": "18a99dafe6f1e5d1eb19615aff1341498dc04819",
+      "version": 19,
+      "at": "2026-08-18 21:12:40.789"
+    },
+    "20_sec5": {
+      "revisionId": "3162a5fae113f03fe3d442674015cf980fbc9fb5",
+      "version": 25,
+      "at": "2026-08-18 21:13:32.841"
+    },
+    "21_roadmap": {
+      "revisionId": "f0b29cc1f1c20686a165e47a714565e4eef7e2bb",
+      "version": 21,
+      "at": "2026-08-18 21:13:18.050"
+    },
+    "22_risk": {
+      "revisionId": "e2c79a989cd909d397a92aa956c678167b469a61",
+      "version": 22,
+      "at": "2026-08-18 21:13:18.118"
+    },
+    "23_gap": {
+      "revisionId": "e0003dc6734df26b364beacdeb10ff6d5186c2f8",
+      "version": 23,
+      "at": "2026-08-18 21:13:18.203"
+    },
+    "24_ending": {
+      "revisionId": "26a67bf97be258e9783a016f6f1c98a989501d14",
+      "version": 24,
+      "at": "2026-08-18 21:13:18.247"
+    }
+  }
+}

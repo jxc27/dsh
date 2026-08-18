@@ -1,0 +1,35 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', display: 'flex', flexDirection: 'column' }}>
+  <Box style={{ height: 120, paddingLeft: 64, paddingRight: 64, paddingTop: 22, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0F172A' }}>与主流框架的本质差异</Text>
+    <Box style={{ width: 70, height: 5, background: 'linear-gradient(90deg,#1D4ED8,#06B6D4)', marginTop: 10, borderRadius: 3 }} />
+  </Box>
+  <Box style={{ flex: 1, paddingLeft: 40, paddingRight: 40, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <Table
+      style={{ width: '100%', height: 'auto' }}
+      defaultTextStyle={{ fontSize: 15, textAlign: 'center', color: '#334155' }}
+      defaultCellStyle={{ border: { left: { width: 1, color: '#E2E8F0' }, right: { width: 1, color: '#E2E8F0' }, top: { width: 1, color: '#E2E8F0' }, bottom: { width: 1, color: '#E2E8F0' } } }}
+      cells={[
+        [
+          { text: '维度', textStyle: { bold: true, color: '#FFFFFF', fontSize: 15 }, cellStyle: { background: { color: '#1D4ED8' } } },
+          { text: 'DeepSeek Harness', textStyle: { bold: true, color: '#FFFFFF', fontSize: 15 }, cellStyle: { background: { color: '#06B6D4' } } },
+          { text: '传统框架 (LangChain等)', textStyle: { bold: true, color: '#FFFFFF', fontSize: 15 }, cellStyle: { background: { color: '#475569' } } },
+          { text: 'Claude Code / Codex', textStyle: { bold: true, color: '#FFFFFF', fontSize: 15 }, cellStyle: { background: { color: '#475569' } } },
+        ],
+        ['架构理念', { text: '一切皆插件 (Cordis)', textStyle: { bold: true, color: '#1D4ED8' } }, '核心 + 外挂工具', '集成产品 (耦合)'],
+        ['模型锁定', { text: '无（近 40 家）', textStyle: { bold: true, color: '#1D4ED8' } }, '无', 'Claude / OpenAI 系'],
+        ['Agent Loop 可替换', { text: '是（本身是插件）', textStyle: { bold: true, color: '#1D4ED8' } }, '否', '否'],
+        ['会话可观测', { text: 'append-only 全事件流', textStyle: { bold: true, color: '#1D4ED8' } }, '需商业版', '有限'],
+        ['沙箱', { text: 'OS 级 (Landlock等)', textStyle: { bold: true, color: '#1D4ED8' } }, '需自实现', '终端沙箱'],
+        ['生产就绪度', 'v0.1 预览 (破坏性变更)', '高', '高'],
+        ['定位', { text: '平台 / 底座', textStyle: { bold: true, color: '#1D4ED8' } }, '全栈 AI 工程', '终端开发者'],
+      ]}
+    />
+    <Box style={{ marginTop: 16, background: '#F1F5F9', borderRadius: 10, padding: '14px 20px', borderLeft: '5px solid #06B6D4' }}>
+      <Text style={{ fontSize: 18, color: '#0F172A' }}><Text style={{ fontWeight: 'bold', color: '#1D4ED8' }}>关键差异</Text>：只有 dsh 把「Agent Loop 本身」做成可替换插件——这正是我们「不被模型绑定、可深度定制」诉求的唯一解。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 60, paddingLeft: 64, paddingRight: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#475569' }}>DeepSeek Harness · 视讯行业落地战略汇报</Text>
+    <Text style={{ fontSize: 14, color: '#475569' }}>12 / 24</Text>
+  </Box>
+</Slide>

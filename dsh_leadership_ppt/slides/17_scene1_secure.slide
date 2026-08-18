@@ -1,0 +1,31 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', display: 'flex', flexDirection: 'column' }}>
+  <Box style={{ height: 120, paddingLeft: 64, paddingRight: 64, paddingTop: 22, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0F172A' }}>场景一：涉密合规落地要点</Text>
+    <Box style={{ width: 70, height: 5, background: 'linear-gradient(90deg,#1D4ED8,#06B6D4)', marginTop: 10, borderRadius: 3 }} />
+  </Box>
+  <Box style={{ flex: 1, paddingLeft: 64, paddingRight: 64, display: 'flex', gap: 28, alignItems: 'stretch' }}>
+    <Box style={{ width: '32%', background: 'linear-gradient(135deg,#1D4ED8,#06B6D4)', borderRadius: 14, padding: 32, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+      <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.4 }}>只讲通用技术架构</Text>
+      <Text style={{ fontSize: 17, color: '#D6E4FF', marginTop: 16, lineHeight: 1.6 }}>不涉及任何具体单位、系统名、密钥。满足「数据不出域 + 自主可控」的合规底线。</Text>
+    </Box>
+    <Box style={{ width: '68%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+      {[
+        ['全链路内网', 'dsh + 模型 + ASR + 向量库全部内网部署，无公网依赖'],
+        ['离线推理', '本地权重（DeepSeek/Qwen 私有化），ctx.llm 指向内网服务'],
+        ['禁出网能力', '禁 ctx.web 搜索、禁远程沙箱、禁用云端视觉插件'],
+        ['网络隔离（必补）', 'dsh 文件沙箱不覆盖网络，需防火墙白名单 / 专网补齐'],
+        ['审计与国密', 'append-only 日志天然可举证；叠加国密加密、分级权限'],
+        ['国产化适配', '支持麒麟 / 统信 UOS、国产 GPU（昇腾 / 寒武纪）'],
+      ].map(([t, d], i) => (
+        <Box key={i} style={{ display: 'flex', gap: 14, alignItems: 'center', padding: '7px 0', borderBottom: i < 5 ? '1px solid #E2E8F0' : 'none' }}>
+          <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1D4ED8', width: 200, flexShrink: 0 }}>{t}</Text>
+          <Text style={{ fontSize: 16, color: '#475569', lineHeight: 1.4 }}>{d}</Text>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+  <Box style={{ height: 60, paddingLeft: 64, paddingRight: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#475569' }}>DeepSeek Harness · 视讯行业落地战略汇报</Text>
+    <Text style={{ fontSize: 14, color: '#475569' }}>17 / 24</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,32 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', display: 'flex', flexDirection: 'column' }}>
+  <Box style={{ height: 120, paddingLeft: 64, paddingRight: 64, paddingTop: 22, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0F172A' }}>能力边界：诚实的 7 条</Text>
+    <Box style={{ width: 70, height: 5, background: 'linear-gradient(90deg,#1D4ED8,#06B6D4)', marginTop: 10, borderRadius: 3 }} />
+  </Box>
+  <Box style={{ flex: 1, paddingLeft: 64, paddingRight: 64, display: 'flex', gap: 28, alignItems: 'stretch' }}>
+    <Box style={{ width: '32%', background: 'linear-gradient(135deg,#1D4ED8,#06B6D4)', borderRadius: 14, padding: 32, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.4 }}>它是底座，不是成品</Text>
+      <Text style={{ fontSize: 18, color: '#D6E4FF', marginTop: 18, lineHeight: 1.6 }}>主动讲清边界，反而让领导更信任方案的可行性。这 7 条决定我们「要补什么」。</Text>
+    </Box>
+    <Box style={{ width: '68%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+      {[
+        ['不内置视觉', 'DeepSeek 文本模型不能读图，监控场景需自搭视觉桥接'],
+        ['沙箱不覆盖网络', '文件隔离 ≠ 网络隔离，涉密场景必须外部补网络控制'],
+        ['不是成品应用', '是运行时底座，需我们组装 + 定制行业能力'],
+        ['预览版不稳', 'API 会破坏性变更，需用版本锁定 + 隔离实验'],
+        ['无特权内核的代价', '自由度高但安全靠配置组合，需自建威胁模型'],
+        ['生态早期', '插件质量参差，核心能力必须自己掌控'],
+        ['视觉结果出域风险', '云端视觉图片会离开本机，涉密须用本地模型'],
+      ].map(([t, d], i) => (
+        <Box key={i} style={{ display: 'flex', gap: 14, alignItems: 'center', padding: '7px 0', borderBottom: i < 6 ? '1px solid #E2E8F0' : 'none' }}>
+          <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1D4ED8', width: 220, flexShrink: 0 }}>{t}</Text>
+          <Text style={{ fontSize: 16, color: '#475569', lineHeight: 1.4 }}>{d}</Text>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+  <Box style={{ height: 60, paddingLeft: 64, paddingRight: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#475569' }}>DeepSeek Harness · 视讯行业落地战略汇报</Text>
+    <Text style={{ fontSize: 14, color: '#475569' }}>11 / 24</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,39 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', display: 'flex', flexDirection: 'column' }}>
+  <Box style={{ height: 120, paddingLeft: 64, paddingRight: 64, paddingTop: 22, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0F172A' }}>实施路线图：P0 → P1 → P2</Text>
+    <Box style={{ width: 70, height: 5, background: 'linear-gradient(90deg,#1D4ED8,#06B6D4)', marginTop: 10, borderRadius: 3 }} />
+  </Box>
+  <Box style={{ flex: 1, paddingLeft: 64, paddingRight: 64, display: 'flex', flexDirection: 'column', gap: 14 }}>
+    <Box style={{ height: 260, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+      <svg width='1000' height='260' viewBox='0 0 1000 260'>
+        <text x='0' y='30' fontSize='14' fill='#475569'>月 →</text>
+        {[0, 2, 4, 6, 8, 10, 12].map((m, i) => (
+          <text key={i} x={120 + i * 140} y='30' fontSize='13' fill='#94A3B8' textAnchor='middle'>{m}</text>
+        ))}
+        <rect x='120' y='50' width='280' height='50' rx='10' fill='#06B6D4' />
+        <text x='260' y='80' fontSize='17' fill='#FFFFFF' fontWeight='bold' textAnchor='middle'>P0 认知验证（1–2 月）</text>
+        <rect x='120' y='120' width='560' height='50' rx='10' fill='#1D4ED8' />
+        <text x='400' y='150' fontSize='17' fill='#FFFFFF' fontWeight='bold' textAnchor='middle'>P1 试点（3–6 月）：私有化 + 行业插件 + 安全加固</text>
+        <rect x='120' y='190' width='840' height='50' rx='10' fill='#0F172A' />
+        <text x='540' y='220' fontSize='17' fill='#FFFFFF' fontWeight='bold' textAnchor='middle'>P2 推广（6–12 月）：规模化 + 沉淀自有插件资产</text>
+        <line x1='120' y1='36' x2='120' y2='240' stroke='#CBD5E1' strokeWidth='1' />
+      </svg>
+    </Box>
+    <Box style={{ flex: 1, display: 'flex', gap: 16 }}>
+      {[
+        ['投入极小', '1–2 人、1–2 月先做 POC，预算极低、风险可控'],
+        ['产出清晰', '验证可行性 → 试点落地 → 沉淀可复用「行业智能体」'],
+        ['节奏稳健', '每次汇报带阶段性成果与数据，再争取下一轮资源'],
+      ].map(([t, d]) => (
+        <Box key={t} style={{ flex: 1, background: '#F1F5F9', borderRadius: 12, padding: '16px 18px', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1D4ED8' }}>{t}</Text>
+          <Text style={{ fontSize: 16, color: '#475569', marginTop: 6, lineHeight: 1.5 }}>{d}</Text>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+  <Box style={{ height: 60, paddingLeft: 64, paddingRight: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#475569' }}>DeepSeek Harness · 视讯行业落地战略汇报</Text>
+    <Text style={{ fontSize: 14, color: '#475569' }}>21 / 24</Text>
+  </Box>
+</Slide>

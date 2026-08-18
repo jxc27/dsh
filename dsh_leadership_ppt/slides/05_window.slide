@@ -1,0 +1,33 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', display: 'flex', flexDirection: 'column' }}>
+  <Box style={{ height: 120, paddingLeft: 64, paddingRight: 64, paddingTop: 22, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0F172A' }}>卡位窗口期：现象级开源项目</Text>
+    <Box style={{ width: 70, height: 5, background: 'linear-gradient(90deg,#1D4ED8,#06B6D4)', marginTop: 10, borderRadius: 3 }} />
+  </Box>
+  <Box style={{ flex: 1, paddingLeft: 64, paddingRight: 64, display: 'flex', alignItems: 'center', gap: 56 }}>
+    <Box style={{ width: '42%' }}>
+      <Text style={{ fontSize: 26, color: '#475569' }}>DeepSeek Harness 发布仅</Text>
+      <Box style={{ display: 'flex', alignItems: 'baseline', gap: 8, marginTop: 4 }}>
+        <Text style={{ fontSize: 120, fontWeight: 'bold', color: '#1D4ED8', lineHeight: 1 }}>5</Text>
+        <Text style={{ fontSize: 48, fontWeight: 'bold', color: '#1D4ED8' }}>天</Text>
+      </Box>
+      <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#06B6D4', marginTop: 6 }}>即获 15.7 万 GitHub Star</Text>
+      <Text style={{ fontSize: 18, color: '#475569', marginTop: 14 }}>42 小时破 10 万 Star，是近年增长最快的开源项目之一。</Text>
+    </Box>
+    <Box style={{ width: '58%', display: 'flex', flexDirection: 'column', gap: 18 }}>
+      {[
+        ['竞争者尚未卡位', '生态早期、插件稀缺，现在是入场做行业插件的最佳窗口'],
+        ['底层已验证', '内核 Cordis 在 Koishi 生态稳定运行 4 年，4000+ 插件验证'],
+        ['官方强背书', 'DeepSeek 从「模型商」转向「Agent 平台商」，战略级投入'],
+      ].map(([t, d]) => (
+        <Box key={t} style={{ background: '#F1F5F9', borderRadius: 12, padding: '16px 20px', borderLeft: '5px solid #06B6D4' }}>
+          <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#0F172A' }}>{t}</Text>
+          <Text style={{ fontSize: 17, color: '#475569', marginTop: 4, lineHeight: 1.5 }}>{d}</Text>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+  <Box style={{ height: 60, paddingLeft: 64, paddingRight: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#475569' }}>DeepSeek Harness · 视讯行业落地战略汇报</Text>
+    <Text style={{ fontSize: 14, color: '#475569' }}>05 / 24</Text>
+  </Box>
+</Slide>

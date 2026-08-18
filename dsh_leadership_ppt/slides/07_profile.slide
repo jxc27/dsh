@@ -1,0 +1,32 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', display: 'flex', flexDirection: 'column' }}>
+  <Box style={{ height: 120, paddingLeft: 64, paddingRight: 64, paddingTop: 22, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0F172A' }}>项目画像：一个「Agent 基础设施」</Text>
+    <Box style={{ width: 70, height: 5, background: 'linear-gradient(90deg,#1D4ED8,#06B6D4)', marginTop: 10, borderRadius: 3 }} />
+  </Box>
+  <Box style={{ height: 540, paddingLeft: 64, paddingRight: 64, display: 'flex', gap: 36, alignItems: 'center', overflow: 'hidden' }}>
+    <Box style={{ width: '42%', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+      <Text style={{ fontSize: 18, color: '#0F172A', lineHeight: 1.5 }}>DeepSeek Harness（<Text style={{ fontWeight: 'bold', color: '#1D4ED8' }}>dsh</Text>）是 DeepSeek AI 开源的「<Text style={{ fontWeight: 'bold', color: '#1D4ED8' }}>一切皆插件</Text>」Agent 运行时。</Text>
+      <Text style={{ fontSize: 16, color: '#475569', marginTop: 10, lineHeight: 1.45 }}>它不是聊天机器人，也不是模型——而是把 Agent 的部件（模型、工具、会话、沙箱、循环、权限、UI）都做成可替换插件的「操作系统级底座」。</Text>
+      <Text style={{ fontSize: 16, color: '#475569', marginTop: 10, lineHeight: 1.45 }}>底层基于 <Text style={{ fontWeight: 'bold', color: '#1D4ED8' }}>Cordis</Text> 插件元框架，内核已稳定运行 4 年。</Text>
+    </Box>
+    <Box style={{ width: '58%', display: 'flex', flexWrap: 'wrap', gap: 12, alignContent: 'center' }}>
+      {[
+        ['15.7万', 'GitHub Star（5 天）'],
+        ['1.6万', 'Fork 数'],
+        ['MIT', '协议·可闭源商用'],
+        ['TS', 'TypeScript / Node.js'],
+        ['100+', 'monorepo 包'],
+        ['rc.7', '开发者预览版'],
+      ].map(([n, l]) => (
+        <Box key={l} style={{ width: 'calc(33.33% - 8px)', background: '#F1F5F9', borderRadius: 14, padding: '14px 16px', borderLeft: '5px solid #1D4ED8' }}>
+          <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#1D4ED8' }}>{n}</Text>
+          <Text style={{ fontSize: 14, color: '#475569', marginTop: 2 }}>{l}</Text>
+        </Box>
+      ))}
+    </Box>
+  </Box>
+  <Box style={{ height: 60, paddingLeft: 64, paddingRight: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#475569' }}>DeepSeek Harness · 视讯行业落地战略汇报</Text>
+    <Text style={{ fontSize: 14, color: '#475569' }}>07 / 24</Text>
+  </Box>
+</Slide>

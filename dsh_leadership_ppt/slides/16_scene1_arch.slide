@@ -1,0 +1,43 @@
+<Slide style={{ width: '1280px', height: '720px', background: '#FFFFFF', display: 'flex', flexDirection: 'column' }}>
+  <Box style={{ height: 120, paddingLeft: 64, paddingRight: 64, paddingTop: 22, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+    <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#0F172A' }}>场景一：会议控制（涉密）架构</Text>
+    <Box style={{ width: 70, height: 5, background: 'linear-gradient(90deg,#1D4ED8,#06B6D4)', marginTop: 10, borderRadius: 3 }} />
+  </Box>
+  <Box style={{ flex: 1, paddingLeft: 40, paddingRight: 40, display: 'flex', gap: 28, alignItems: 'center' }}>
+    <Box style={{ width: '55%', display: 'flex', justifyContent: 'center' }}>
+      <svg width='580' height='480' viewBox='0 0 580 480'>
+        <text x='140' y='24' fontSize='17' fontWeight='bold' fill='#06B6D4' textAnchor='middle'>智能面（可换模型）</text>
+        <rect x='20' y='40' width='240' height='56' rx='10' fill='#06B6D4' />
+        <text x='140' y='74' fontSize='16' fill='#FFFFFF' fontWeight='bold' textAnchor='middle'>dsh Agent 运行时</text>
+        <rect x='20' y='120' width='240' height='48' rx='10' fill='#0891B2' />
+        <text x='140' y='149' fontSize='15' fill='#FFFFFF' textAnchor='middle'>私有化 ASR（FunASR）</text>
+        <rect x='20' y='192' width='240' height='48' rx='10' fill='#0891B2' />
+        <text x='140' y='221' fontSize='15' fill='#FFFFFF' textAnchor='middle'>本地 LLM（vLLM）</text>
+        <rect x='20' y='264' width='240' height='48' rx='10' fill='#0891B2' />
+        <text x='140' y='293' fontSize='15' fill='#FFFFFF' textAnchor='middle'>向量库（会议检索）</text>
+        <text x='440' y='24' fontSize='17' fontWeight='bold' fill='#1D4ED8' textAnchor='middle'>控制面（确定性）</text>
+        <rect x='320' y='40' width='240' height='56' rx='10' fill='#1D4ED8' />
+        <text x='440' y='74' fontSize='16' fill='#FFFFFF' fontWeight='bold' textAnchor='middle'>会议核心（重写）</text>
+        <rect x='320' y='120' width='240' height='48' rx='10' fill='#2563EB' />
+        <text x='440' y='149' fontSize='15' fill='#FFFFFF' textAnchor='middle'>控制接口（REST/gRPC）</text>
+        <line x1='260' y1='150' x2='320' y2='150' stroke='#475569' strokeWidth='2' />
+        <line x1='320' y1='168' x2='260' y2='220' stroke='#475569' strokeWidth='2' strokeDasharray='5 4' />
+        <text x='290' y='195' fontSize='12' fill='#475569' textAnchor='middle'>事件/转写</text>
+        <text x='290' y='140' fontSize='12' fill='#475569' textAnchor='middle'>指令</text>
+      </svg>
+    </Box>
+    <Box style={{ width: '45%', display: 'flex', flexDirection: 'column', gap: 16 }}>
+      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#0F172A', lineHeight: 1.5 }}>核心判断：控制面与智能面解耦</Text>
+      <Text style={{ fontSize: 18, color: '#475569', lineHeight: 1.6 }}>会议核心（音视频/信令）保持<Text style={{ fontWeight: 'bold', color: '#1D4ED8' }}>确定性、低延迟</Text>；大模型只做「听懂人话 + 生成纪要 + 决策」，通过接口下发指令。</Text>
+      <Box style={{ background: '#F1F5F9', borderRadius: 12, padding: '14px 18px', borderLeft: '5px solid #06B6D4' }}>
+        <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#0F172A' }}>具体能做什么</Text>
+        <Text style={{ fontSize: 16, color: '#475569', marginTop: 4, lineHeight: 1.6 }}>智能纪要 · 自然语言控会 · 会后问答 · 声纹分离（本地建模）。</Text>
+      </Box>
+      <Text style={{ fontSize: 18, color: '#1D4ED8', fontWeight: 'bold' }}>模型挂了，会议照常进行——这是涉密场景的底线。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 60, paddingLeft: 64, paddingRight: 64, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 14, color: '#475569' }}>DeepSeek Harness · 视讯行业落地战略汇报</Text>
+    <Text style={{ fontSize: 14, color: '#475569' }}>16 / 24</Text>
+  </Box>
+</Slide>

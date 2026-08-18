@@ -1,0 +1,24 @@
+<Slide style={{ width: '1280px', height: '720px', position: 'relative', background: 'linear-gradient(135deg, #0B1220 0%, #1D4ED8 100%)', overflow: 'hidden' }}>
+  <svg width='1280' height='720' viewBox='0 0 1280 720' style={{ position: 'absolute', top: 0, left: 0, opacity: 0.16 }}>
+    {[120, 240, 360, 480, 600].map((y, i) => (
+      <line key={'h' + i} x1='0' y1={y} x2='1280' y2={y} stroke='#9FD8F5' strokeWidth='1' />
+    ))}
+    {[160, 320, 480, 640, 800, 960, 1120].map((x, i) => (
+      <line key={'v' + i} x1={x} y1='0' x2={x} y2='720' stroke='#9FD8F5' strokeWidth='1' />
+    ))}
+    <circle cx='1040' cy='180' r='120' fill='none' stroke='#06B6D4' strokeWidth='2' opacity='0.5' />
+    <circle cx='1040' cy='180' r='70' fill='none' stroke='#06B6D4' strokeWidth='2' opacity='0.7' />
+  </svg>
+  <Box style={{ position: 'absolute', left: 80, top: 220, right: 80 }}>
+    <Text style={{ fontSize: 20, color: '#9FD8F5', letterSpacing: 4 }}>DEEPSEEK HARNESS · 视讯行业战略汇报</Text>
+    <Text style={{ fontSize: 62, fontWeight: 'bold', color: '#FFFFFF', marginTop: 18, lineHeight: 1.25 }}>
+      基于 DeepSeek Harness 的<br/>视讯智能化战略与落地路径
+    </Text>
+    <Box style={{ width: 120, height: 6, background: '#06B6D4', marginTop: 26, borderRadius: 3 }} />
+    <Text style={{ fontSize: 22, color: '#CBD5E1', marginTop: 28 }}>一份给决策层 · 战略层 · 技术领导的立项参考</Text>
+  </Box>
+  <Box style={{ position: 'absolute', left: 80, bottom: 48, right: 80, display: 'flex', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 16, color: '#94A3B8' }}>汇报人：视讯研发团队　|　2026-08-18</Text>
+    <Text style={{ fontSize: 16, color: '#94A3B8' }}>内部资料 · 仅供研讨</Text>
+  </Box>
+</Slide>
